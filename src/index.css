@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+
+select {
+  background-color: #27272a; 
+  color: white;
+}
+
+select option {
+  background-color: #18181b; 
+  color: white;
+}
+
+.input {
+  width: 100%;
+  background: #27272a;
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 10px;
+  border-radius: 12px;
+  color: white;
+}
+.input:focus {
+  outline: none;
+  border-color: #dc2626;
+}
+
